@@ -1,4 +1,4 @@
-<h1 align="center">Hi👋 I am AFTAB AlAM</h1>
+<h1 align="center">Hi👋 I am AFTAB ALAM</h1>
 <h3 align="center">A passionate Computer Science Engineer from India</h3>
 <img align="right" alt="Coding" width="200" src="https://png.pngtree.com/png-vector/20230801/ourmid/pngtree-computer-science-character-working-at-desk-vector-png-image_6828778.png">
 
